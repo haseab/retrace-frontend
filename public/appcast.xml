@@ -10,6 +10,15 @@
 
         <!-- Latest version should be first -->
         <item>
+            <title>Version 0.9.5</title>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
+            <pubDate>Mon, 30 Nov 2026 15:33:01 GMT</pubDate>
+            <description>&lt;h2&gt;Retrace v0.9.5&lt;/h2&gt;&lt;ul&gt;&lt;li&gt;Prevent capture-time accessibility queries to Retrace&amp;#x27;s own process that could crash when a Retrace window is visible.&lt;/li&gt;&lt;li&gt;Add multi-display recording and timeline navigation, with improved foreground-window attribution.&lt;/li&gt;&lt;li&gt;Keep recording enabled while storage and encoding recover.&lt;/li&gt;&lt;li&gt;Improve dashboard window grouping, keyboard activation, and clipboard shortcuts in filters.&lt;/li&gt;&lt;/ul&gt;</description>
+            <enclosure url="https://cdn.retrace.to/Retrace-v0.9.5.dmg" sparkle:edSignature="lleHNCue2U0ntMOE6Yn8S/oSzTUvTnINpbY+Goyi/IXmlUELWKKXbq4LamEFBjtH337iSiPzNmBY0kMulrPqAw==" length="24950553" type="application/octet-stream" />
+        </item>
+
+        <item>
             <title>Version 0.9.4</title>
             <sparkle:version>16</sparkle:version>
             <sparkle:shortVersionString>0.9.4</sparkle:shortVersionString>
