@@ -10,6 +10,15 @@
 
         <!-- Latest version should be first -->
         <item>
+            <title>Version 0.9.6</title>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>0.9.6</sparkle:shortVersionString>
+            <pubDate>Mon, 07 Dec 2026 21:23:57 GMT</pubDate>
+            <description><![CDATA[<h2>Retrace v0.9.6</h2><ul><li>Add a local history CLI for search, timeline navigation, text and image export, usage analytics, diagnostics, and supported settings. Install the terminal command from Advanced Settings.</li><li>Add opt-in Smarter Search with local text and screenshot embeddings, local reranking, and preparation progress.</li><li>Choose hybrid, full-text, or semantic retrieval. Full-text search supports AND by default, explicit OR, quoted phrases, and exclusions. Narrow results by date, app, window title, or URL, then optionally reorder the full-text matches by meaning.</li><li>Include a search playbook and focused help topics for agents and terminal users.</li><li>Add independent timeline quick filters for window titles and URLs, and improve storage-health checks and browser URL lookup recovery.</li></ul><p>Requires macOS 13 or later on Apple Silicon. Optional text reranking requires macOS 14 or later.</p>]]></description>
+            <enclosure url="https://cdn.retrace.to/Retrace-v0.9.6.dmg" sparkle:edSignature="O+S05Dc7MkeU6osf9FjMr9X0zdnmytTSpoHc+vBRFygfJAW+PeklQS+0RsSRCuLCmGGUGWIVp7GyHUPwHZFbAA==" length="238148814" type="application/octet-stream" />
+        </item>
+
+        <item>
             <title>Version 0.9.5</title>
             <sparkle:version>17</sparkle:version>
             <sparkle:shortVersionString>0.9.5</sparkle:shortVersionString>
